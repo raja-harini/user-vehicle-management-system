@@ -5,7 +5,7 @@ import org.example.uservehiclemanagamentsystem.model.Vehicle;
 import java.util.HashMap;
 
 public class VehicleRepository {
-    private HashMap<String, Vehicle> vehicleDB=new HashMap<>();
+    private static HashMap<String, Vehicle> vehicleDB=new HashMap<>();
 
     public void addVehicle(Vehicle vehicle){
         vehicleDB.put(vehicle.getVehicleID(),vehicle);

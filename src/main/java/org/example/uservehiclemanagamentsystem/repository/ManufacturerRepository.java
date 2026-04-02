@@ -5,7 +5,7 @@ import org.example.uservehiclemanagamentsystem.model.Manufacturer;
 import java.util.HashMap;
 
 public class ManufacturerRepository {
-    private HashMap<String, Manufacturer> manufacturerDB=new HashMap<>();
+    private static HashMap<String, Manufacturer> manufacturerDB=new HashMap<>();
 
     public void addManufacturer(Manufacturer manufacturer){
         manufacturerDB.put(manufacturer.getManufacturerID(), manufacturer);

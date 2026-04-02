@@ -5,7 +5,7 @@ import java.util.*;
 
 public class RecallRepository {
 
-    private HashMap<String, Recall> recallDB = new HashMap<>();
+    private static HashMap<String, Recall> recallDB = new HashMap<>();
 
     public void addRecall(Recall recall) {
         recallDB.put(recall.getRecallId(), recall);

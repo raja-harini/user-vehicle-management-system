@@ -6,7 +6,7 @@ import java.util.HashMap;
 import java.util.List;
 
 public class UserRepository {
-    private HashMap<String, User> userDB=new HashMap<>();
+    private static HashMap<String, User> userDB=new HashMap<>();
 
     public void addUser(User user){
         userDB.put(user.getUserID(),user);
